@@ -1,0 +1,35 @@
+name: apex_f1
+description: APEX — F1 racing companion app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  google_fonts: ^6.2.1
+  animate_do: ^3.3.4
+  lottie: ^3.1.0
+  carousel_slider: ^5.0.0
+  smooth_page_indicator: ^1.1.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/drivers/
+    - assets/teams/
+    - assets/circuits/
+    - assets/cars/
+    - assets/animations/
